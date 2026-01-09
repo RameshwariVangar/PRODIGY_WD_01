@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Quiz Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="logo">QuizMaster</div>
+  <ul>
+    <li><a href="#quiz">Quiz</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1>Welcome to Interactive Quiz!</h1>
+  <p>Scroll and click the options to see JS in action</p>
+</section>
+
+<section id="quiz" class="quiz-section">
+  <div class="quiz-box">
+    <h2 id="question">Which language runs in a browser?</h2>
+    <ul id="options">
+      <li onclick="checkAnswer(this)">Java</li>
+      <li onclick="checkAnswer(this)">C++</li>
+      <li onclick="checkAnswer(this)">JavaScript</li>
+      <li onclick="checkAnswer(this)">Python</li>
+    </ul>
+    <p id="feedback"></p>
+    <button onclick="nextQuestion()">Next Question</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
